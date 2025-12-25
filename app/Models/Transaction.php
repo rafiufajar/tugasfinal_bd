@@ -18,6 +18,10 @@ class Transaction extends Model
         'amount',
     ];
 
+    protected $casts = [
+        'date' => 'date',
+    ];
+
     public function user()
     {
         return $this->belongsTo(User::class);
